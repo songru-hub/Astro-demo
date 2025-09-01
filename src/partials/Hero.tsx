@@ -33,6 +33,15 @@ const Hero = () => (
               https://github.com/songru-hub/Astro-demo
             </a>
           </div>
+          <div>
+            参考教程
+            <a
+              className="text-cyan-400 hover:underline"
+              href="https://www.bilibili.com/opus/959440907347689475?from=search&spm_id_from=333.337.0.0"
+            >
+              https://www.bilibili.com/opus/959440907347689475?from=search&spm_id_from=333.337.0.0
+            </a>
+          </div>
         </div>
       }
       avatar={

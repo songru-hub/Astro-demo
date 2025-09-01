@@ -20,7 +20,7 @@ const ProjectList = () => (
         description="这是知乎-我的个人中心"
         link="https://www.zhihu.com/people/wang-xiao-25-70-74"
         img={{
-          src: '/src/images/zhihu.png',
+          src: '/assets/images/zhihu.png',
           alt: 'Project Web Design',
         }}
         category={
